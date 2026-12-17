@@ -1,0 +1,21 @@
+# Du lieu SQLite va CSV
+data/
+du_lieu_kali/
+wifi_ap_da_loc.csv
+
+# Mo hinh da huan luyen
+*.pkl
+
+# File Python tam
+__pycache__/
+*.pyc
+
+# File Java da bien dich
+*.class
+
+# File backup
+backup/
+
+# File loi tao ra
+BaoCaoWiFi.pdf
+du.doan.py
