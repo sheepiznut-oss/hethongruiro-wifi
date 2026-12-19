@@ -1,0 +1,17 @@
+# Tuyet doi khong commit du lieu tho chua dinh danh nguoi dung
+*.cap
+*-01.csv
+ap_all.csv
+ap_lab.csv
+da_thay.txt
+
+# Python & Java build artifacts
+__pycache__/
+*.pyc
+*.class
+.venv/
+venv/
+
+# Khong commit file Word
+*.docx
+~$*.docx

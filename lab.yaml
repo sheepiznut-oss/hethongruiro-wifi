@@ -1,0 +1,68 @@
+ghi_chu: >-
+  Chi cac BSSID duoi day duoc ghi. Moi AP khac bi loai truoc khi luu (FR-02).
+  Dai lab-a ket hop 11 BSSID STU_* tieu bieu (da duoc GV cho phep) va 21 BSSID
+  tu phien S20261210T061614 de dam bao du 3 muc rui ro (thap, trung_binh, cao).
+interface: wlan0
+ranges:
+  lab-a:
+    mo_ta: Dai du lieu thuc te da dang (STU_* + phien S20261210T061614, du 3 muc nhan)
+    kenh: [1, 3, 6, 11]
+    bssid:
+    # --- Nhom STU_* tieu bieu (11 BSSID: 10 thap + 1 trung_binh kenh 3) ---
+    - 48:c0:93:2d:bc:b2   # STU_2 (CH 11, WPA2/CCMP -> thap)
+    - 58:c1:7a:de:ee:e1   # STU_2 (CH 1, WPA2/CCMP -> thap)
+    - 58:c1:7a:de:f0:d1   # STU_2 (CH 1, WPA2/CCMP -> thap)
+    - 58:c1:7a:de:f9:01   # STU_2 (CH 11, WPA2/CCMP -> thap)
+    - 58:c1:7a:df:00:51   # STU_2 (CH 1, WPA2/CCMP -> thap)
+    - 58:c1:7a:e8:53:c1   # STU_2 (CH 11, WPA2/CCMP -> thap)
+    - 58:d9:d5:00:d3:74   # STU_7 (CH 3 chong lan, WPA2/CCMP -> trung_binh)
+    - b4:a2:5c:b4:34:57   # STU_HOI_NGHI (CH 1, WPA2/CCMP -> thap)
+    - b4:a2:5c:b4:41:ef   # STU_2 (5 GHz CH 100, WPA2/CCMP -> thap)
+    - bc:e6:7c:36:98:c1   # STU_2 (CH 6, WPA2/CCMP -> thap)
+    - bc:e6:7c:36:99:61   # STU_2 (CH 1, WPA2/CCMP -> thap)
+    - bc:e6:7c:40:df:41   # STU_2 (CH 6, WPA2/CCMP -> thap)
+
+    # --- Phien S20261210T061614: Nhom CAO (Mang mo OPN - 6 BSSID) ---
+    - 48:b4:c3:6e:f8:81   # AEON VN FREE WIFI (CH 1, OPN -> cao)
+    - 48:b4:c3:6e:f8:80   # AEON-HHT (CH 1, OPN -> cao)
+    - da:b3:70:a3:02:39   # Swensen's Guest (CH 1, OPN -> cao)
+    - 72:85:c4:fc:19:8d   # MLB_Guest (CH 6, OPN -> cao)
+    - ec:74:d7:92:87:49   # GGG CRYSTAL JADE (CH 1, OPN -> cao)
+    - ea:55:a8:b3:1c:98   # Decathlon Free Wi-Fi (CH 1, OPN -> cao)
+
+    # --- Phien S20261210T061614: Nhom TRUNG BINH (WPA1 / TKIP / Kenh 3 - 10 BSSID) ---
+    - 12:81:d4:24:a2:41   # TK21-Noibo (CH 1, WPA1+WPA2 -> trung_binh)
+    - 12:81:d4:25:3a:98   # TK21-Noibo (CH 1, WPA1+WPA2 -> trung_binh)
+    - 12:81:d4:25:3e:a0   # TK21-Noibo (CH 11, WPA1+WPA2 -> trung_binh)
+    - 12:81:d4:25:3b:48   # TK21-Noibo (CH 11, WPA1+WPA2 -> trung_binh)
+    - 02:02:d1:bc:46:23   # FC-0002D1BC4622 (CH 1, WPA2/TKIP -> trung_binh)
+    - 02:02:d1:b9:0e:7f   # FC-0002D1B90E7E (CH 1, WPA2/TKIP -> trung_binh)
+    - 00:95:69:8c:51:03   # IPCWiFi02892E (CH 6, WPA2/TKIP -> trung_binh)
+    - 02:02:d1:bc:45:c9   # FC-0002D1BC45C8 (CH 1, WPA2/TKIP -> trung_binh)
+    - 22:be:b4:40:a8:38   # VuongDinh (CH 3 chong lan -> trung_binh)
+    - 20:be:b4:00:a8:38   # AON-CROCODILE (CH 3 chong lan -> trung_binh)
+
+    # --- Phien S20261210T061614: Nhom THAP (WPA2-CCMP / WPA3-SAE - 5 BSSID) ---
+    - 76:da:80:2a:3a:12   # LAB-PHONE (CH 6, WPA2/CCMP -> thap)
+    - b4:62:2e:b7:ab:bd   # CPS01993 (CH 1, WPA3+WPA2/SAE -> thap)
+    - f2:74:d7:9a:3e:1d   # StaffGC (CH 6, WPA2/CCMP -> thap)
+    - ec:74:d7:9a:3e:1d   # GONGCHA (CH 6, WPA2/CCMP -> thap)
+    - 40:d6:3c:76:c1:e9   # ZZZENDOMALL2F (CH 11, WPA2/CCMP -> thap)
+
+  lab-mau:
+    mo_ta: Dai lab gia lap bo sung WEP & Evil Twin (du 3 muc rui ro)
+    kenh: [1, 3, 6, 11]
+    bssid:
+    - 02:4c:41:42:00:01
+    - 02:4c:41:42:00:02
+    - 02:4c:41:42:00:03
+    - 02:4c:41:42:00:04
+    - 02:4c:41:42:00:05
+    - 02:4c:41:42:00:66
+    - 02:4c:41:42:00:07
+    - 02:4c:41:42:00:08
+    bssid_evil_twin:
+    - 02:4c:41:42:00:66
+  lab-b:
+    mo_ta: Phong lab B (chua co thiet bi — dung de kiem thu tu choi FR-02 / NFR-04)
+    bssid: []
