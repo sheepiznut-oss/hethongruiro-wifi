@@ -1,0 +1,37 @@
+{
+  "accuracy": 1.0,
+  "baseline_accuracy": 1.0,
+  "baseline_f1_macro": 1.0,
+  "confusion_matrix": [
+    [
+      5,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      2
+    ]
+  ],
+  "f1_macro": 1.0,
+  "hash_du_lieu": "3556def203beb5ae",
+  "hat_giong": 42,
+  "labels_order": [
+    "thap",
+    "trung_binh",
+    "cao"
+  ],
+  "mo_hinh": "ExtraTreesClassifier(n_estimators=100, max_depth=8, class_weight='balanced')",
+  "phien_ban_ma": "local-v1.0",
+  "phuong_phap_tach": "GroupShuffleSplit(bssid)",
+  "so_mau_test": 8,
+  "so_mau_train": 35,
+  "tong_mau": 43,
+  "ty_le_tach": 0.2
+}
