@@ -1,0 +1,13 @@
+ma_yeu_cau,nhom,phu_trach,tep_trien_khai,kiem_thu_bang_chung,trang_thai
+FR-01,Chuc nang,Nguyen Thi Mong Kieu,backend/scanner.py; frontend/Main.java (IF-01),tests/test_srs.py::test_fr01_parse_nmcli_and_netsh_and_filter,Dat
+FR-02,Chuc nang,Nguyen Thi Mong Kieu,lab.yaml; backend/scanner.py::validate_lab_range,tests/test_srs.py::test_fr02_and_nfr04_reject_outside_lab_and_log,Dat
+FR-03,Chuc nang,Nguyen Thi Mong Kieu,backend/labeling.py; backend/db.py (DR-02); frontend/Main.java (IF-02),tests/test_srs.py::test_fr03_unique_label_per_ap_per_session,Dat
+FR-04,Chuc nang,Tran Hai Yen,backend/train.py::_deterministic_split; backend/db.py (DR-04),tests/test_srs.py::test_fr04_fr05_fr06_fr07_fr08_end_to_end,Dat
+FR-05,Chuc nang,Tran Hai Yen,backend/predict.py; du_doan.py; frontend/Main.java (IF-03),tests/test_srs.py::test_fr04_fr05_fr06_fr07_fr08_end_to_end,Dat
+FR-06,Chuc nang,Tran Hai Yen,backend/predict.py::explain_prediction; frontend/Main.java (IF-03),tests/test_srs.py::test_fr04_fr05_fr06_fr07_fr08_end_to_end,Dat
+FR-07,Chuc nang,Nguyen Thi Mong Kieu,backend/reporting.py; frontend/Main.java (IF-04),tests/test_srs.py::test_fr04_fr05_fr06_fr07_fr08_end_to_end,Dat
+FR-08,Chuc nang,Tran Hai Yen,backend/train.py::train_and_evaluate; models/metrics.json,tests/test_srs.py::test_fr04_fr05_fr06_fr07_fr08_end_to_end,Dat
+NFR-01,Phi chuc nang,Nhom 1,backend/scanner.py (chi doc thu dong; khong phat goi),Ra soat ma nguon,Dat
+NFR-02,Phi chuc nang,Nhom 1,README.md; lab.yaml (ghi ro pham vi duoc GV cho phep),Ra soat tai lieu,Dat
+NFR-03,Phi chuc nang,Nhom 1,README.md; requirements.txt; scripts/seed_data.py,Demo dung lai tren may moi,Dat
+NFR-04,Phi chuc nang,Nguyen Thi Mong Kieu,backend/scanner.py::log_rejection; logs/tu_choi.log,tests/test_srs.py::test_fr02_and_nfr04_reject_outside_lab_and_log,Dat
